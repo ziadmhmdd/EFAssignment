@@ -15,7 +15,7 @@ namespace EFAssignment.Migrations
                 name: "Course_Insts",
                 columns: table => new
                 {
-                    Inst_ID = table.Column<int>(type: "int", nullable: false)
+                    Inst_ID = table.Column<int>(type: "int", nullable: false) 
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Course_ID = table.Column<int>(type: "int", nullable: false),
                     Evaluate = table.Column<string>(type: "nvarchar(max)", nullable: false)
